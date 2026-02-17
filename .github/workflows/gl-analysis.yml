@@ -1,0 +1,30 @@
+name: GL Dump Basic Analysis
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'je_samples.xlsx'
+      - 'scripts/analyze_gl_dump.py'
+      - '.github/workflows/gl-analysis.yml'
+
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run GL analysis
+        run: python scripts/analyze_gl_dump.py
+
+      - name: Upload analysis outputs
+        uses: actions/upload-artifact@v4
+        with:
+          name: gl-analysis-outputs
+          path: outputs/

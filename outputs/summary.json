@@ -1,0 +1,467 @@
+{
+  "source_file": "/workspace/data/je_samples.xlsx",
+  "generated_at_utc": "2026-02-17T04:51:11.465045Z",
+  "sheets": {
+    "JELineItems": {
+      "row_count": 37905,
+      "column_count": 30,
+      "columns": {
+        "JEEntryKey": {
+          "non_blank_count": 37905,
+          "blank_count": 0,
+          "unique_count": 18951,
+          "numeric": {
+            "min": 20151.0,
+            "max": 20169568.0,
+            "mean": 18228372.991294026,
+            "median": 20158478.0,
+            "sum": 690946478235.0
+          }
+        },
+        "JENumber": {
+          "non_blank_count": 37905,
+          "blank_count": 0,
+          "unique_count": 18951,
+          "numeric": {
+            "min": 20151.0,
+            "max": 20169568.0,
+            "mean": 18228372.991294026,
+            "median": 20158478.0,
+            "sum": 690946478235.0
+          }
+        },
+        "JEIdentifier": {
+          "non_blank_count": 37905,
+          "blank_count": 0,
+          "unique_count": 18951,
+          "numeric": {
+            "min": 20151.0,
+            "max": 20169568.0,
+            "mean": 18228372.991294026,
+            "median": 20158478.0,
+            "sum": 690946478235.0
+          }
+        },
+        "GLAccountNumber": {
+          "non_blank_count": 37905,
+          "blank_count": 0,
+          "unique_count": 74,
+          "numeric": {
+            "min": 11845.0,
+            "max": 86200.0,
+            "mean": 29372.425072655216,
+            "median": 14260.0,
+            "sum": 1111746289.0
+          }
+        },
+        "BLANK": {
+          "non_blank_count": 0,
+          "blank_count": 37905,
+          "unique_count": 0
+        },
+        "EffectiveDate": {
+          "non_blank_count": 37905,
+          "blank_count": 0,
+          "unique_count": 492,
+          "numeric": {
+            "min": 41821.0,
+            "max": 42551.0,
+            "mean": 42196.874475662844,
+            "median": 42194.0,
+            "sum": 1599472527.0
+          },
+          "date_range": {
+            "min": "2014-07-01",
+            "max": "2016-06-30"
+          }
+        },
+        "Period": {
+          "non_blank_count": 37905,
+          "blank_count": 0,
+          "unique_count": 24,
+          "date_range": {
+            "min": "2015-01",
+            "max": "2016-12"
+          },
+          "top_values": [
+            [
+              "2016-12",
+              1949
+            ],
+            [
+              "2016-09",
+              1928
+            ],
+            [
+              "2016-11",
+              1914
+            ],
+            [
+              "2015-04",
+              1832
+            ],
+            [
+              "2015-10",
+              1764
+            ],
+            [
+              "2016-10",
+              1698
+            ],
+            [
+              "2016-04",
+              1680
+            ],
+            [
+              "2016-08",
+              1676
+            ],
+            [
+              "2015-12",
+              1634
+            ],
+            [
+              "2015-09",
+              1632
+            ]
+          ]
+        },
+        "EntryDate": {
+          "non_blank_count": 37905,
+          "blank_count": 0,
+          "unique_count": 719,
+          "numeric": {
+            "min": 41815.0,
+            "max": 42551.0,
+            "mean": 42195.87344677483,
+            "median": 42194.0,
+            "sum": 1599434583.0
+          },
+          "date_range": {
+            "min": "2014-06-25",
+            "max": "2016-06-30"
+          }
+        },
+        "PreparerID": {
+          "non_blank_count": 37905,
+          "blank_count": 0,
+          "unique_count": 15,
+          "top_values": [
+            [
+              "POS",
+              7892
+            ],
+            [
+              "GUESTSYS",
+              6826
+            ],
+            [
+              "Victoria Simpson|Accounting Manager",
+              6144
+            ],
+            [
+              "Carolyn Slater|Food Operations Manager\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 ",
+              5658
+            ],
+            [
+              "Elizabeth Rees|Food Operations Manager\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 ",
+              4444
+            ],
+            [
+              "Brian Gibson|Assistant Manager\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 ",
+              1970
+            ],
+            [
+              "Yvonne Chapman|Catering Manager\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 \u00a0",
+              1572
+            ],
+            [
+              "Rodney Wilkins|Maintenance Supervisor",
+              976
+            ],
+            [
+              "Trevor Roberts|Housekeeping Supervisor\u00a0\u00a0\u00a0 \u00a0\u00a0\u00a0",
+              896
+            ],
+            [
+              "Alexander Knox|Assistant Manager\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 ",
+              842
+            ]
+          ]
+        },
+        "Source": {
+          "non_blank_count": 37905,
+          "blank_count": 0,
+          "unique_count": 14,
+          "top_values": [
+            [
+              "CREDIT CARD RECEIPT        ",
+              10263
+            ],
+            [
+              "CHECK                      ",
+              8602
+            ],
+            [
+              "PURCHASE CARD              ",
+              5276
+            ],
+            [
+              "PAYROLL S/B JV             ",
+              3936
+            ],
+            [
+              "CASH RECEIPT               ",
+              3370
+            ],
+            [
+              "CASH RECEIPT",
+              2851
+            ],
+            [
+              "PAYROLL JV                 ",
+              1734
+            ],
+            [
+              "CHECK",
+              1174
+            ],
+            [
+              "PAYROLL MANUAL JV          ",
+              250
+            ],
+            [
+              "REGULAR JV                 ",
+              204
+            ]
+          ]
+        },
+        "BusinessUnit": {
+          "non_blank_count": 37905,
+          "blank_count": 0,
+          "unique_count": 9,
+          "top_values": [
+            [
+              "FOOD SERVICE",
+              18010
+            ],
+            [
+              "HOTEL",
+              11648
+            ],
+            [
+              "HOTEL PANTRY",
+              3290
+            ],
+            [
+              "HOUSEKEEPING",
+              2506
+            ],
+            [
+              "MAINTENANCE",
+              1961
+            ],
+            [
+              "Hotel",
+              330
+            ],
+            [
+              "OPER - GENERAL",
+              99
+            ],
+            [
+              "PAYROLL S/B JV",
+              60
+            ],
+            [
+              "INTEREST",
+              1
+            ]
+          ]
+        },
+        "JEDescription": {
+          "non_blank_count": 37905,
+          "blank_count": 0,
+          "unique_count": 3065
+        },
+        "Debit": {
+          "non_blank_count": 18952,
+          "blank_count": 18953,
+          "unique_count": 12014,
+          "numeric": {
+            "min": -160918.46,
+            "max": 318505.8,
+            "mean": 2287.7508071176453,
+            "median": 236.32,
+            "sum": 43355165.54568665
+          }
+        },
+        "Credit": {
+          "non_blank_count": 18954,
+          "blank_count": 18951,
+          "unique_count": 12016,
+          "numeric": {
+            "min": -318505.8,
+            "max": 160918.46,
+            "mean": -2287.388706641685,
+            "median": -236.32,
+            "sum": -43355165.54568664
+          }
+        },
+        "Amount": {
+          "non_blank_count": 37905,
+          "blank_count": 0,
+          "unique_count": 24011,
+          "numeric": {
+            "min": -318505.8,
+            "max": 318505.8,
+            "mean": 1.439643374393238e-16,
+            "median": -0.05,
+            "sum": 0.0
+          }
+        },
+        "AbsoluteAmount": {
+          "non_blank_count": 0,
+          "blank_count": 37905,
+          "unique_count": 0
+        },
+        "SysManInd": {
+          "non_blank_count": 0,
+          "blank_count": 37905,
+          "unique_count": 0
+        },
+        "UserDefined1": {
+          "non_blank_count": 0,
+          "blank_count": 37905,
+          "unique_count": 0
+        },
+        "UserDefined2": {
+          "non_blank_count": 0,
+          "blank_count": 37905,
+          "unique_count": 0
+        },
+        "UserDefined3": {
+          "non_blank_count": 0,
+          "blank_count": 37905,
+          "unique_count": 0
+        },
+        "PeriodFlag": {
+          "non_blank_count": 0,
+          "blank_count": 37905,
+          "unique_count": 0
+        },
+        "AccountType": {
+          "non_blank_count": 37905,
+          "blank_count": 0,
+          "unique_count": 4,
+          "top_values": [
+            [
+              "Assets",
+              20110
+            ],
+            [
+              "Revenue",
+              8540
+            ],
+            [
+              "Expenses",
+              7113
+            ],
+            [
+              "Liabilities",
+              2142
+            ]
+          ]
+        },
+        "AccountClass": {
+          "non_blank_count": 37905,
+          "blank_count": 0,
+          "unique_count": 18,
+          "top_values": [
+            [
+              "Cash",
+              16770
+            ],
+            [
+              "SG&A",
+              4033
+            ],
+            [
+              "Sales-Hotel",
+              3892
+            ],
+            [
+              "Sales-Dining",
+              2884
+            ],
+            [
+              "Inventory",
+              2871
+            ],
+            [
+              "Accrued Payroll",
+              2064
+            ],
+            [
+              "Sales-Other",
+              1756
+            ],
+            [
+              "Payroll Expense",
+              941
+            ],
+            [
+              "Other Expenses",
+              910
+            ],
+            [
+              "Payroll Taxes",
+              784
+            ]
+          ]
+        },
+        "GLAccountStartingBalance": {
+          "non_blank_count": 3,
+          "blank_count": 37902,
+          "unique_count": 1,
+          "top_values": [
+            [
+              "INVENTORY - FOOD SERVICE    ",
+              3
+            ]
+          ]
+        },
+        "GLAccountEndingBalance": {
+          "non_blank_count": 0,
+          "blank_count": 37905,
+          "unique_count": 0
+        },
+        "SortOrder": {
+          "non_blank_count": 0,
+          "blank_count": 37905,
+          "unique_count": 0
+        },
+        "GLAccountName": {
+          "non_blank_count": 37905,
+          "blank_count": 0,
+          "unique_count": 73
+        },
+        "Category": {
+          "non_blank_count": 0,
+          "blank_count": 37905,
+          "unique_count": 0
+        },
+        "Marked": {
+          "non_blank_count": 0,
+          "blank_count": 37905,
+          "unique_count": 0
+        },
+        "MarkedInReport": {
+          "non_blank_count": 0,
+          "blank_count": 37905,
+          "unique_count": 0
+        }
+      }
+    }
+  }
+}
